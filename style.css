@@ -176,6 +176,23 @@ body{
 
 @media screen and (max-width: 760px){
     
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #0e0000;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        border-radius: 5px;
+        width: 150px;
+      }
+
+      .nav-links.show {
+        display: flex;
+        font-size: 15px;
+      }
+
+
     .navbar{
         ul{
             display: none;
@@ -215,7 +232,22 @@ body{
 }
 
 @media screen and (max-width: 550px){
-    
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #0e0000;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        border-radius: 5px;
+        width: 150px;
+      }
+
+      .nav-links.show {
+        display: flex;
+        font-size: 15px;
+      }
+
     .navbar{
         ul{
             display: none;
@@ -255,13 +287,29 @@ body{
 }
 
 @media screen and (max-width: 450px){
-    
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #0e0000;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        border-radius: 5px;
+        width: 150px;
+      }
+
+      .nav-links.show {
+        display: flex;
+        font-size: 15px;
+      }
+
     .navbar{
         ul{
             display: none;
         }
 
         #menu{
+            cursor: grab;
             display: block;
             color: white;
             float: right;
@@ -299,7 +347,22 @@ body{
 }
 
 @media screen and (max-width: 380px){
-    
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #0e0000;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        border-radius: 5px;
+        width: 120px;
+      }
+
+      .nav-links.show {
+        display: flex;
+        font-size: 11px;
+      }
+
     .navbar{
         ul{
             display: none;
